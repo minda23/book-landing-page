@@ -1,0 +1,18 @@
+body{
+    margin: var(--margin);
+    padding: 0;
+    box-sizing: border-box;
+   
+}
+
+.header{
+    position: relative;
+}
+
+
+.header__logo-box{
+    color: var(--header-logo-color);
+    position: absolute;
+    top: 0.5rem;
+    left: 7.5rem;
+}

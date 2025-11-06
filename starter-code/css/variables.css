@@ -1,0 +1,58 @@
+:root {
+    /* font-family */
+    --heading-font: "Poppins", sans-serif;
+    --btn-font-family: "Space Mono", monospace;
+    --font-weight-heading: 100;
+
+    /* body default */
+    --background-color: #FAF5F3;
+    --margin: 1rem;
+
+    /* header variables */
+    --header-logo-color:#062630;
+    --margin-top: 5rem;
+
+    /*main variables */
+    --heading-color:linear-gradient(180deg, #FF9A70 0%, #1A3A40 100%);
+    --margin-icons: 1.5rem;
+
+    /*btn variables  */
+  
+     --btn-bg: #F1E8E0;
+     --btn-text: #012D43;
+
+
+    /* spacing  */
+    --icon--width: 2.5rem;
+    --btn-padding-y: 0.75rem;     
+    --btn-padding-x: 1.25rem;     
+    --btn-gap: 0.5rem;   
+
+    /* line height */
+    --heading-line-height: 210%;
+
+    /*font weight */
+      --btn-font-weight: 700;
+
+    /*font size main section  */
+  
+    --btn-font-size: 1.5rem;
+    --main-heading-width:12rem;
+    --main-heading-font-size:2.5rem;
+    --text-font-size: 1.25rem;
+
+    /* border radius  */
+    --img-radius:5rem;
+     --btn-radius: 0.75rem;      
+    
+
+    /* width main section */
+    --main-box-width:35.625rem;
+    --main-box-height: 20.625rem;
+    --img-main-width: 33rem;
+    --img-main-height: 37.875rem;
+    
+    /* animation */
+     --btn-transition: background-color 0.2s ease;
+    
+}

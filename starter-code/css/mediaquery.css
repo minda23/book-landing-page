@@ -1,0 +1,19 @@
+@media screen and (min-width: 900px) {
+  .main__boxes{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    align-items: center;
+    gap:2rem;
+    }
+  .main__box-info{
+        max-width: var( --main-box-width);
+        max-height: var( --main-box-height);
+    }
+
+  .main__image img{
+        max-width:var( --img-main-width) ;
+        max-height:var( --img-main-height);
+        margin-top: var( --margin-top)
+    }
+}
